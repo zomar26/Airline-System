@@ -1,0 +1,44 @@
+C:\Users\hp\Downloads\SW1\SW1\SW1\bin\Debug\Database1.mdf
+C:\Users\hp\Downloads\SW1\SW1\SW1\bin\Debug\Database1_log.ldf
+C:\Users\hp\Downloads\SW1\SW1\SW1\bin\Debug\SW1.exe.config
+C:\Users\hp\Downloads\SW1\SW1\SW1\bin\Debug\SW1.exe
+C:\Users\hp\Downloads\SW1\SW1\SW1\bin\Debug\SW1.pdb
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form1.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form10.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form11.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form2.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form3.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form4.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form5.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form6.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form7.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form8.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Form9.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.Properties.Resources.resources
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.csproj.GenerateResource.cache
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.exe
+C:\Users\hp\Downloads\SW1\SW1\SW1\obj\Debug\SW1.pdb
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\bin\Debug\Database1.mdf
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\bin\Debug\Database1_log.ldf
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\bin\Debug\SW1.exe.config
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\bin\Debug\SW1.exe
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\bin\Debug\SW1.pdb
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.csproj.AssemblyReference.cache
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form1.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form10.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form11.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form2.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form3.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form4.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form5.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form6.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form7.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form8.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Form9.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.Properties.Resources.resources
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.csproj.GenerateResource.cache
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.csproj.CoreCompileInputs.cache
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.exe
+C:\Users\omare\OneDrive\سطح المكتب\SW11\SW1\SW1\SW1\obj\Debug\SW1.pdb
